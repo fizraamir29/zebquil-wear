@@ -2,7 +2,7 @@ export interface Product {
   id: string;
   title: string;
   slug: string;
-  category: 'Women' | 'Men' | 'Bridal' | 'Shoes' | 'Accessories';
+  category: 'Women' | 'Men' | 'Embroidered Suits' | 'Lawn & Cotton' | 'Stitched & Unstitched' | 'Active & Gymwear' | 'Office & Party Wear' | 'Shoes' | 'Accessories';
   subCategory?: string;
   price: number;
   salePrice?: number;
@@ -57,13 +57,13 @@ export interface Order {
   createdAt: string;
 }
 
-// Initial luxury Pakistani haute-couture catalog
+// Initial luxury Pakistani haute-couture catalog with 100% working high-res images
 let INITIAL_PRODUCTS: Product[] = [
   {
-    id: 'zbq-001',
-    title: 'NOIR COUTURE EMBROIDERED VELVET',
+    id: 'zbq-101',
+    title: 'NOIR EMBROIDERED VELVET FORMAL SUIT',
     slug: 'noir-couture-embroidered-velvet',
-    category: 'Women',
+    category: 'Embroidered Suits',
     subCategory: 'Luxury Formals',
     price: 34500,
     salePrice: 29900,
@@ -75,9 +75,8 @@ let INITIAL_PRODUCTS: Product[] = [
       'Care: Dry Clean Only'
     ],
     images: [
-      'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
     colors: ['Jet Black', 'Onyx Gold'],
@@ -87,14 +86,14 @@ let INITIAL_PRODUCTS: Product[] = [
     rating: 5.0,
     reviewsCount: 28,
     sku: 'ZEB-W-NOIR-01',
-    seoKeywords: ['Pakistani luxury velvet dress', 'black embroidered bridal formal', 'Zebquil Wear couture']
+    seoKeywords: ['Pakistani luxury velvet dress', 'black embroidered formal suit', 'Zebquil Wear couture']
   },
   {
-    id: 'zbq-002',
-    title: 'MONOCHROME SILK EMBELLISHED KURTA',
-    slug: 'monochrome-silk-embellished-kurta',
+    id: 'zbq-102',
+    title: 'EXECUTIVE BLACK SILK KURTA SET',
+    slug: 'royal-emerald-raw-silk-kurta',
     category: 'Men',
-    subCategory: 'Festive Wear',
+    subCategory: 'Raw Silk Kurta',
     price: 18900,
     salePrice: 15500,
     description: 'Raw silk tailored royal black kurta set featuring minimal hand-embroidery along the band collar and cuffs. Designed for the modern gentleman who values effortless sophistication.',
@@ -105,8 +104,8 @@ let INITIAL_PRODUCTS: Product[] = [
       'Style Fit: Tailored Modern Slim Fit'
     ],
     images: [
-      'https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
     ],
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Jet Black', 'Ivory White'],
@@ -119,65 +118,150 @@ let INITIAL_PRODUCTS: Product[] = [
     seoKeywords: ['Pakistani men kurta black', 'designer silk men kurta', 'Zebquil men festive']
   },
   {
-    id: 'zbq-003',
-    title: 'ROYAL IVORY HAND-CRAFTED BRIDAL LEHENGA',
-    slug: 'royal-ivory-hand-crafted-bridal-lehenga',
-    category: 'Bridal',
-    subCategory: 'Couture Bridal',
-    price: 145000,
-    salePrice: 129000,
-    description: 'A masterpiece of bridal couture. Pure ivory mesh canvas heavily laden with silver zardozi, nacshi, pearl sequence, and shimmering mirror detailing. Accompanied by twin dupattas for a majestic entrance.',
+    id: 'zbq-103',
+    title: 'IVORY PEARL EMBROIDERED BLAZER SUIT',
+    slug: 'velvet-haute-couture-bridal',
+    category: 'Women',
+    subCategory: 'Office & Party Wear',
+    price: 39000,
+    salePrice: 34500,
+    description: 'Timeless ivory double-breasted formal blazer suit meticulously tailored with pearl buttons and crisp silk lapels. Ideal for executive meetings & high-profile formal soirées.',
     details: [
-      'Fabric: Pure Silk Tissue & Pure Net Dupatta',
-      'Crafting Time: 350+ Hours of Artisanal Hand Embroidery',
-      'Includes: Choli, Lehenga, Primary Dupatta & Veil Dupatta',
-      'Fit: Custom Bespoke Measurement Included'
+      'Fabric: Pure Italian Wool & Silk Lapels',
+      'Includes: Double-Breasted Jacket & Tapered Trousers',
+      'Lining: Pure Silk Jacquard Lining',
+      'Care: Dry Clean Only'
     ],
     images: [
-      'https://images.unsplash.com/photo-1546804784-896d0dca3800?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80'
     ],
-    sizes: ['Bespoke Custom Fit'],
-    colors: ['Pearl Ivory', 'Obsidian Silver'],
-    stock: 5,
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: ['Pearl Ivory', 'Obsidian Black'],
+    stock: 10,
     featured: true,
-    isNewArrival: false,
+    isNewArrival: true,
     rating: 5.0,
-    reviewsCount: 12,
-    sku: 'ZEB-B-ROYAL-03',
-    seoKeywords: ['Pakistani ivory bridal lehenga', 'designer bridal wear Pakistan', 'Zebquil bridal masterwork']
+    reviewsCount: 34,
+    sku: 'ZEB-W-BLAZER-03',
+    seoKeywords: ['women ivory blazer suit', 'luxury party wear suit', 'Zebquil couture blazer']
   },
   {
-    id: 'zbq-004',
-    title: 'BLACK VELVET EMBROIDERED KHUSSA & LOAFERS',
+    id: 'zbq-104',
+    title: 'FESTIVE CHIFFON DUPATTA LAWN 3-PIECE',
+    slug: 'festive-chiffon-lawn-3piece',
+    category: 'Lawn & Cotton',
+    subCategory: 'Stitched & Unstitched',
+    price: 16500,
+    salePrice: 12900,
+    description: 'Premium printed and embroidered summer lawn 3-piece suit with a lightweight pure Bamberg chiffon dupatta and dyed cotton trousers.',
+    details: [
+      'Fabric: 100% Superfine Lawn & Chiffon Dupatta',
+      'Work: Schiffli Border Embroidery & Digital Prints',
+      'Includes: Shirt, Trousers & Chiffon Dupatta',
+      'Available as: Stitched & Unstitched'
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&w=800&q=80'
+    ],
+    sizes: ['Unstitched', 'S', 'M', 'L', 'XL'],
+    colors: ['Blush Pink', 'Mint Green', 'Ivory'],
+    stock: 25,
+    featured: true,
+    isNewArrival: true,
+    rating: 4.8,
+    reviewsCount: 42,
+    sku: 'ZEB-LAWN-04',
+    seoKeywords: ['Pakistani lawn suit 3pc', 'embroidered lawn suit unstitched', 'Zebquil summer lawn']
+  },
+  {
+    id: 'zbq-105',
+    title: 'PERFORMANCE ATHLEISURE TRACKSUIT',
+    slug: 'performance-athleisure-tracksuit',
+    category: 'Active & Gymwear',
+    subCategory: 'Gym & Sportswear',
+    price: 11000,
+    salePrice: 8500,
+    description: 'High-performance moisture-wicking activewear tracksuit. Engineered for maximum flexibility, gym workouts, and casual outdoor training.',
+    details: [
+      'Fabric: Breathable Poly-Elastane Tech Fleece',
+      'Features: Zipper Pockets, Adjustable Hood & Ribbed Cuffs',
+      'Includes: Zip Hoodie & Jogger Trousers'
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
+    ],
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    colors: ['Charcoal Gray', 'Jet Black'],
+    stock: 18,
+    featured: true,
+    isNewArrival: true,
+    rating: 4.9,
+    reviewsCount: 21,
+    sku: 'ZEB-ACT-05',
+    seoKeywords: ['men activewear tracksuit', 'gymwear online Pakistan', 'Zebquil athleisure']
+  },
+  {
+    id: 'zbq-106',
+    title: 'MONOCHROME ELEGANT PARTY DRESS',
+    slug: 'monochrome-elegant-party-dress',
+    category: 'Office & Party Wear',
+    subCategory: 'Party Pret',
+    price: 25000,
+    salePrice: 21500,
+    description: 'Minimalist monochrome partywear dress designed with asymmetric drapery and subtle tone-on-tone sequin detailing.',
+    details: [
+      'Fabric: Premium Georgette Silk',
+      'Style: Asymmetric Hem with Belt Accent',
+      'Includes: Dress & Slip'
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80'
+    ],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Raven Black', 'Deep Wine'],
+    stock: 15,
+    featured: true,
+    isNewArrival: false,
+    rating: 4.7,
+    reviewsCount: 31,
+    sku: 'ZEB-PARTY-06',
+    seoKeywords: ['party dress Pakistan', 'monochrome formal pret', 'Zebquil party wear']
+  },
+  {
+    id: 'zbq-107',
+    title: 'HANDCRAFTED TILLA EMBROIDERED KHUSSA',
     slug: 'black-velvet-embroidered-khussa',
     category: 'Shoes',
     subCategory: 'Footwear',
     price: 8900,
     salePrice: 7490,
-    description: 'Handcrafted luxury velvet shoes with tilla metallic thread motifs and padded leather inner cushion for supreme comfort during wedding festivities.',
+    description: 'Handcrafted luxury velvet shoes with tilla metallic thread motifs and padded leather inner cushion for supreme comfort during festivities.',
     details: [
       'Material: Italian Micro-Velvet & Pure Bovine Leather Sole',
       'Craft: Traditional Hand-worked Tilla Stitching',
       'Cushioning: Double Layer Memory Cushioning'
     ],
     images: [
-      'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80'
     ],
     sizes: ['38', '39', '40', '41', '42', '43', '44'],
     colors: ['Midnight Black', 'Metallic Silver'],
     stock: 30,
     featured: true,
     isNewArrival: true,
-    rating: 4.8,
-    reviewsCount: 42,
-    sku: 'ZEB-S-KHUSSA-04',
+    rating: 4.9,
+    reviewsCount: 53,
+    sku: 'ZEB-S-KHUSSA-07',
     seoKeywords: ['handmade Pakistani velvet khussa', 'designer shoes men women', 'black luxury loafers']
   },
   {
-    id: 'zbq-005',
-    title: 'ZEBQUIL MONOGRAM LEATHER CLUTCH',
+    id: 'zbq-108',
+    title: 'ZEBQUIL EMBLEM LEATHER EVENING CLUTCH',
     slug: 'zebquil-monogram-leather-clutch',
     category: 'Accessories',
     subCategory: 'Bags & Clutches',
@@ -190,53 +274,25 @@ let INITIAL_PRODUCTS: Product[] = [
       'Interior: Soft Suede Lining with Card Slots'
     ],
     images: [
-      'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=1000&q=80'
+      'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80'
     ],
     sizes: ['One Size'],
     colors: ['Noir Matte', 'Chalk White'],
     stock: 18,
-    featured: false,
-    isNewArrival: true,
-    rating: 4.9,
-    reviewsCount: 15,
-    sku: 'ZEB-A-CLUTCH-05',
-    seoKeywords: ['luxury black evening clutch', 'Pakistani fashion handbags', 'Zebquil leather clutch']
-  },
-  {
-    id: 'zbq-006',
-    title: 'LUMINOUS CHIFFON EMBROIDERED DRESS',
-    slug: 'luminous-chiffon-embroidered-drapery',
-    category: 'Women',
-    subCategory: 'Pret Couture',
-    price: 24900,
-    salePrice: 21500,
-    description: 'Floaty chiffon 3-piece suit adorned with tone-on-tone black sequin embroidery, tailored cigarette pants, and a scalloped border dupatta.',
-    details: [
-      'Fabric: Pure Bamberg Chiffon',
-      'Includes: Shirt, Inner Slip, Trousers & Dupatta',
-      'Care: Dry Clean Only'
-    ],
-    images: [
-      'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1000&q=80'
-    ],
-    sizes: ['XS', 'S', 'M', 'L', 'XL'],
-    colors: ['Raven Black', 'Snow White'],
-    stock: 12,
     featured: true,
-    isNewArrival: false,
-    rating: 4.7,
-    reviewsCount: 31,
-    sku: 'ZEB-W-CHIFFON-06',
-    seoKeywords: ['chiffon black pret dress', 'Pakistani formal wear', 'Zebquil embroidered dress']
+    isNewArrival: true,
+    rating: 5.0,
+    reviewsCount: 17,
+    sku: 'ZEB-A-CLUTCH-08',
+    seoKeywords: ['luxury black evening clutch', 'Pakistani fashion handbags', 'Zebquil leather clutch']
   }
 ];
 
 export let INITIAL_REVIEWS: Review[] = [
   {
     id: 'rev-1',
-    productId: 'zbq-001',
+    productId: 'zbq-101',
     userName: 'Ayesha Malik',
     userCity: 'Lahore',
     rating: 5,
@@ -246,7 +302,7 @@ export let INITIAL_REVIEWS: Review[] = [
   },
   {
     id: 'rev-2',
-    productId: 'zbq-001',
+    productId: 'zbq-101',
     userName: 'Zainab Qureshi',
     userCity: 'Islamabad',
     rating: 5,
@@ -256,7 +312,7 @@ export let INITIAL_REVIEWS: Review[] = [
   },
   {
     id: 'rev-3',
-    productId: 'zbq-002',
+    productId: 'zbq-102',
     userName: 'Hamza Chaudhry',
     userCity: 'Karachi',
     rating: 5,
@@ -277,9 +333,9 @@ let INITIAL_ORDERS: Order[] = [
     address: 'House 42, Block C2, Gulberg III',
     items: [
       {
-        productId: 'zbq-001',
-        title: 'NOIR COUTURE EMBROIDERED VELVET',
-        image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=80',
+        productId: 'zbq-101',
+        title: 'NOIR EMBROIDERED VELVET FORMAL SUIT',
+        image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80',
         size: 'M',
         color: 'Jet Black',
         quantity: 1,
@@ -295,7 +351,7 @@ let INITIAL_ORDERS: Order[] = [
   }
 ];
 
-// Memory Data State Handlers (Synced locally with fallback persistence)
+// Memory Data State Handlers
 export function getProductsStore(): Product[] {
   return INITIAL_PRODUCTS;
 }
@@ -340,7 +396,6 @@ export function addReviewStore(review: Omit<Review, 'id' | 'date'>): Review {
   };
   INITIAL_REVIEWS.unshift(newReview);
   
-  // recalculate product rating
   const product = INITIAL_PRODUCTS.find(p => p.id === review.productId);
   if (product) {
     const prodReviews = INITIAL_REVIEWS.filter(r => r.productId === review.productId);
